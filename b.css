@@ -1,0 +1,502 @@
+body {
+            font-family: 'Montserrat', sans-serif;
+            line-height: 1.5;
+            margin: 0;
+        }
+        
+            :root {
+            --primary-color-hai: #7fad39;
+            --text-color-hai: #1c1c1c;
+            --para-color-hai: #6f6f6f;
+            --bg-gray-hai: #f5f5f5;
+            --border-color-hai: #ebebeb;
+        }
+        * {
+            margin: 0;
+            box-sizing: border-box;
+            list-style: none;
+        }
+        a {
+            text-decoration: none;
+            color: inherit;
+        }
+        ul {
+            list-style: none;
+        }
+        .header-hai {
+            max-width: 1170px;
+            margin: 0 auto;
+            display:flex;
+            height: 90px;
+            align-items: center;
+        }
+        .o1-hai {
+            width: calc(25% - 25px);
+            margin-right:25px;
+        }
+        .o2-hai {
+            display:flex;
+            width: 75%;
+        }
+        .menu-hai {
+            width: 70%;
+            font-weight: bold;
+        }
+        .menu-hai ul {
+            display: flex;
+            padding-left: 0;
+            gap: 30px;
+        }
+        .menu-hai ul li:nth-child(4){
+            transform: scale(1.2); 
+            color: #7fad39;
+        }
+        .menu-hai ul li:hover {
+            transform: scale(1.2); 
+            transition: transform 0.5s;
+            color: #7fad39;
+        }
+        .cart-hai {
+            width: 30%;
+            display: flex;
+            justify-content: flex-end;
+        }
+        .icon-hai {
+            display: flex;
+            width: 60%;
+            padding-left: 10px; 
+            display: flex;
+            gap:10px;
+            justify-content: flex-end;
+        }
+        .icon-hai a:hover {
+            transform: scale(1.2); 
+            transition: transform 0.5s;
+            color: #7fad39;
+        }
+        .cart-price-hai {
+            width: 40%;
+            display: flex;
+            justify-content: flex-end;
+        }
+ 
+.chinh-section {
+  position: relative;
+  background-image: url("https://benhvienauco.com.vn/wp-content/uploads/2025/01/ca_chua_beff_2.jpg"); 
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  height: 300px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+}
+
+
+.chinh-section .overlay {
+  position: absolute;
+  inset: 0;
+  background: rgba(0, 0, 0, 0.5);
+}
+.chinh-content {
+  position: relative;
+  z-index: 2;
+  color: white;
+}
+
+.chinh-content h2 {
+  margin: 0 0 10px;
+  font-size: 60px;
+  font-weight: 800;
+}
+
+.phu-links {
+  font-size: 24px;
+  font-weight: 800;
+}
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    color: #1c1c1c;
+    background: #fff;
+}
+
+.container {
+    width: 1170px;
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 0 15px;
+}
+
+.shopping-cart {
+    padding: 60px 0;
+}
+
+.cart-table {
+    width: 100%;
+    border-collapse: collapse;
+}
+
+.cart-table thead tr {
+    border-bottom: 1px solid #ebebeb;
+}
+
+.cart-table th {
+    font-size: 20px;
+    font-weight: 800;
+    padding-bottom: 25px;
+    text-align: center;
+}
+
+.cart-table th.product-title {
+    text-align: left;
+}
+
+.cart-table tbody tr {
+    border-bottom: 1px solid #ebebeb;
+}
+
+.cart-table td {
+    padding: 35px 0;
+    text-align: center;
+    vertical-align: middle;
+}
+
+/* Cột sản phẩm */
+.cart-product {
+    display: flex;
+    align-items: center;
+    gap: 30px;
+    text-align: left;
+}
+
+.cart-product img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    background: #f5f5f5;
+}
+
+.cart-product span {
+    font-size: 18px;
+    color: #1c1c1c;
+}
+
+/* Giá và tổng */
+.cart-price,
+.cart-total {
+    font-size: 20px;
+    font-weight: 800;
+    color: #1c1c1c;
+}
+
+/* Ô số lượng */
+.quantity-box {
+    width: 140px;
+    height: 45px;
+    background: #f5f5f5;
+    display: flex;
+    align-items: center;
+    justify-content: space-around;
+    margin: 0 auto;
+}
+
+.quantity-box button {
+    border: none;
+    background: transparent;
+    font-size: 18px;
+    color: #6f6f6f;
+    cursor: pointer;
+}
+
+.quantity-box span {
+    font-size: 16px;
+    color: #1c1c1c;
+}
+
+/* Nút xóa */
+.cart-close {
+    font-size: 30px;
+    color: #b2b2b2;
+    cursor: pointer;
+}
+
+/* Nút bên dưới */
+.cart-buttons {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-top: 35px;
+}
+
+.cart-btn {
+    display: inline-block;
+    padding: 16px 35px;
+    background: #f5f5f5;
+    color: #1c1c1c;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    text-decoration: none;
+}
+
+.cart-btn:hover {
+    background: #7fad39;
+    color: #fff;
+}
+
+.cart-bottom {
+    padding: 30px 0 60px;
+}
+
+.cart-bottom-wrap {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    gap: 60px;
+}
+
+/* Discount Codes */
+.discount-box {
+    width: 48%;
+}
+
+.discount-box h3,
+.cart-total-box h3 {
+    font-size: 22px;
+    font-weight: 800;
+    margin-bottom: 30px;
+}
+
+.coupon-form {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.coupon-form input {
+    width: 300px;
+    height: 56px;
+    border: 1px solid #cccccc;
+    outline: none;
+    padding: 0 20px;
+    font-size: 16px;
+    color: #6f6f6f;
+}
+
+.coupon-form input::placeholder {
+    color: #b2b2b2;
+}
+
+.coupon-form button {
+    height: 56px;
+    padding: 0 35px;
+    border: none;
+    background: #6f6f6f;
+    color: #fff;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 4px;
+    cursor: pointer;
+}
+
+/* Cart Total */
+.cart-total-box {
+    width: 48%;
+    background: #f5f5f5;
+    padding: 30px 35px 35px;
+}
+
+.cart-total-box ul {
+    list-style: none;
+}
+
+.cart-total-box ul li {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 0;
+    border-bottom: 1px solid #e1e1e1;
+}
+
+.cart-total-box ul li span {
+    font-size: 18px;
+    font-weight: 800;
+    color: #1c1c1c;
+}
+
+.cart-total-box ul li strong {
+    font-size: 20px;
+    font-weight: 800;
+    color: #dd2222;
+}
+
+.checkout-btn {
+    display: block;
+    width: 100%;
+    height: 50px;
+    line-height: 50px;
+    margin-top: 30px;
+    background: #7fad39;
+    color: #fff;
+    text-align: center;
+    text-decoration: none;
+    font-size: 14px;
+    font-weight: 800;
+    letter-spacing: 3px;
+}
+
+        .footer {
+            background: #f3f6fa;
+            padding-top: 70px;
+            padding-bottom: 40px;
+            width: 100%;
+        }
+
+        .footer-content {
+            display: flex;
+            justify-content: space-between;
+        }
+
+        .footer-about {
+            width: 30%;
+        }
+
+        .footer-logo {
+            margin-bottom: 15px;
+            display: block;
+        }
+        .footer-logo img {
+        max-width: 100%;
+        height: auto; 
+        display: block;
+        } 
+
+        .footer-logo span {
+            color: #7fad39;
+        }
+
+        .footer-about ul li {
+            font-size: 14px;
+            color: #1c1c1c;
+        }
+
+        .footer-links {
+            width: 30%;
+        }
+
+        .footer-links h6 {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 25px;
+        }
+
+        .footer-links-group {
+            display: flex;
+            gap: 40px;
+        }
+
+        .footer-links ul li {
+            margin-bottom: 10px;
+        }
+
+        .footer-links ul li {
+            font-size: 14px;
+            color: #1c1c1c;
+        }
+
+        .footer-links ul li:hover {
+            color: #7fad39;
+            transform: scale(1.2);
+            transition: transform 0.5s;
+        }
+
+        .footer-newsletter {
+            width: 35%;
+        }
+
+        .footer-newsletter h6 {
+            font-size: 16px;
+            font-weight: 700;
+            margin-bottom: 15px;
+        }
+
+        .footer-newsletter p {
+            font-size: 14px;
+            color: #1c1c1c;
+            margin-bottom: 25px;
+        }
+        .newsletter-form {
+            position: relative;
+            margin-bottom: 30px;
+        }
+
+        .newsletter-form input {
+            width: 100%;
+            height: 46px;
+            padding-left: 20px;
+            font-size: 14px;
+            border: 1px solid #ededed;
+        }
+
+        .newsletter-form button {
+            position: absolute;
+            right: 0;
+            top: 0;
+            height: 100%;
+            padding: 0 25px;
+            background: #7fad39;
+            color: #ffffff;
+            border: none;
+            font-weight: 700;
+            font-size: 14px;
+        }
+
+        .footer-social a {
+            display: inline-flex;
+            width: 40px;
+            height: 40px;
+            background: #ffffff;
+            color: #1c1c1c;
+            border-radius: 50%;
+            align-items: center;
+            justify-content: center;
+            margin-right: 10px;
+        }
+
+        .footer-social a:hover {
+            background: #7fad39;
+            color: #ffffff;
+            transform: scale(1.2); 
+            transition: transform 0.5s;
+        }
+        .footer-links-group ul{
+        padding-left: 0px;
+    }
+.footer-about ul{
+    padding-left: 0px;
+}
+@media (max-width: 991px) {
+    .footer-content{
+        flex-wrap: wrap;
+    }
+    .footer-links {
+        width: 50%;
+    }
+    .footer-about{
+        width: 50%;
+    }
+    .footer-newsletter{
+        width:100%;
+    }
+    .footer-newsletter{
+        margin: 40px 0;
+    }
+}
